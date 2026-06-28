@@ -1,0 +1,205 @@
+.hero {
+  position: relative;
+  height: 100vh;
+  height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: clamp(56px, 8vh, 100px) 24px clamp(70px, 9vh, 130px);
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(212, 175, 55, 0.18), transparent 60%),
+    radial-gradient(ellipse at 50% 100%, rgba(186, 122, 118, 0.16), transparent 55%),
+    linear-gradient(180deg, #fbf6ec, #f4e9d4);
+}
+
+.hero-frame {
+  position: absolute;
+  inset: 32px;
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  border-radius: 18px;
+  pointer-events: none;
+}
+.hero-frame::before,
+.hero-frame::after {
+  content: '';
+  position: absolute;
+  width: 80px;
+  height: 80px;
+  border: 1px solid var(--gold);
+  opacity: 0.7;
+}
+.hero-frame::before { top: -10px; left: -10px; border-right: none; border-bottom: none; }
+.hero-frame::after { bottom: -10px; right: -10px; border-left: none; border-top: none; }
+
+.hero-inner {
+  position: relative;
+  z-index: 5;
+  width: 100%;
+  max-width: 900px;
+  max-height: 100%;
+  margin: 0 auto;
+  padding: 0 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-blessing {
+  font-family: var(--font-serif);
+  font-size: clamp(1rem, 2.4vw, 1.55rem);
+  color: var(--deep);
+  letter-spacing: 0.05em;
+  margin-bottom: clamp(12px, 3vh, 36px);
+}
+
+.hero-invite-text {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(0.95rem, 1.9vw, 1.2rem);
+  color: var(--text-soft);
+  max-width: 640px;
+  margin: 0 auto clamp(12px, 3vh, 36px);
+  line-height: 1.6;
+}
+
+.hero-names {
+  font-family: var(--font-serif);
+  color: var(--deep);
+  line-height: 1;
+  margin: clamp(6px, 1.4vh, 16px) 0 clamp(8px, 1.8vh, 22px);
+}
+.hero-name {
+  font-size: clamp(2.4rem, min(9vw, 11vh), 6.4rem);
+  font-style: italic;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  display: block;
+}
+.hero-amp {
+  display: block;
+  font-family: var(--font-script);
+  color: var(--gold);
+  font-size: clamp(2rem, min(6vw, 7vh), 4.2rem);
+  margin: clamp(2px, 0.6vh, 6px) 0;
+  line-height: 1;
+}
+
+.hero-parents {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(12px, 2vw, 28px);
+  margin-top: clamp(16px, 4vh, 48px);
+  width: 100%;
+  max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.hero-parent {
+  padding: clamp(10px, 1.6vh, 18px) clamp(14px, 2vw, 20px);
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(2px);
+}
+.hero-parent .label {
+  font-family: var(--font-sans);
+  font-size: clamp(9px, 1.1vw, 11px);
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: clamp(4px, 0.8vh, 8px);
+  display: block;
+}
+.hero-parent .names {
+  font-family: var(--font-serif);
+  font-size: clamp(0.9rem, 1.4vw, 1.05rem);
+  color: var(--text);
+  font-style: italic;
+}
+
+.hero-date {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: clamp(16px, 3.5vh, 44px);
+  padding: clamp(8px, 1.4vh, 12px) 24px;
+  border-top: 1px solid var(--gold);
+  border-bottom: 1px solid var(--gold);
+  color: var(--deep);
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  font-size: clamp(10px, 1.2vw, 12px);
+}
+.hero-date strong { color: var(--gold); font-weight: 500; }
+
+.scroll-indicator {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: var(--text-soft);
+  text-align: center;
+  font-size: 11px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  z-index: 6;
+}
+.scroll-mouse {
+  width: 22px;
+  height: 36px;
+  border: 1px solid var(--gold);
+  border-radius: 20px;
+  margin: 10px auto 0;
+  position: relative;
+}
+.scroll-mouse::after {
+  content: '';
+  position: absolute;
+  top: 6px;
+  left: 50%;
+  width: 3px;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--gold);
+  transform: translateX(-50%);
+  animation: scrollDot 1.6s ease-in-out infinite;
+}
+@keyframes scrollDot {
+  0% { transform: translate(-50%, 0); opacity: 1; }
+  100% { transform: translate(-50%, 14px); opacity: 0; }
+}
+
+.petal {
+  position: absolute;
+  top: -50px;
+  width: 18px;
+  height: 18px;
+  pointer-events: none;
+  opacity: 0.65;
+  z-index: 3;
+}
+
+@media (max-width: 640px) {
+  .hero { padding: clamp(48px, 7vh, 80px) 18px clamp(60px, 8vh, 110px); }
+  .hero-frame { inset: 16px; }
+  .hero-parents { grid-template-columns: 1fr; gap: clamp(8px, 1.4vh, 14px); }
+}
+
+/* Short viewports (landscape phones, small laptops) — tighten further so
+   the whole hero fits within 100svh without scrolling. */
+@media (max-height: 720px) {
+  .hero-blessing { margin-bottom: clamp(8px, 2vh, 18px); }
+  .hero-invite-text { margin-bottom: clamp(8px, 2vh, 18px); line-height: 1.5; }
+  .hero-parents { margin-top: clamp(10px, 2.5vh, 22px); }
+  .hero-date { margin-top: clamp(10px, 2.5vh, 22px); }
+  .scroll-indicator { bottom: 30px; font-size: 10px; }
+  .scroll-mouse { width: 18px; height: 28px; margin-top: 6px; }
+}
+
+@media (max-height: 560px) {
+  .hero-frame { inset: 14px; }
+  .hero-parents { grid-template-columns: 1fr 1fr; }
+}

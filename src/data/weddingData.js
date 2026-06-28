@@ -31,40 +31,30 @@ export const weddingData = {
       id: 1,
       title: "Where It All Began",
       date: "The First Chapter",
-      // description:
-      //   "What started with a simple conversation soon turned into endless laughter and genuine companionship. Somewhere between the smiles, we found a love that felt beautifully effortless.",
       image: "/assets/images/1.jpeg"
     },
     {
       id: 2,
       title: "Blessed Together",
       date: "Love & Faith",
-      // description:
-      //   "Hand in hand, we sought blessings for our journey. Every prayer, every peaceful moment, and every shared belief made our bond stronger than ever.",
       image: "/assets/images/3.jpeg"
     },
     {
       id: 3,
       title: "Everyday Adventures",
       date: "Making Memories",
-      // description:
-      //   "From spontaneous outings to carefree afternoons, we discovered that the happiest moments aren't planned—they're simply spent together.",
       image: "/assets/images/4.jpeg"
     },
     {
       id: 4,
       title: "Dreaming Together",
       date: "Looking Ahead",
-      // description:
-      //   "Life gave us countless reasons to celebrate. Dressed in our best, surrounded by joy, we created memories that we'll cherish for a lifetime.",
       image: "/assets/images/7.jpeg"
     },
     {
       id: 5,
       title: "Forever Awaits",
       date: "The Next Chapter",
-      // description:
-      //   "Looking toward the horizon with hearts full of dreams, we're ready to begin our greatest adventure yet—walking hand in hand into a lifetime of love.",
       image: "/assets/images/5.jpeg"
     }
   ],
@@ -80,27 +70,27 @@ export const weddingData = {
       icon: '✦',
       directionsUrl: 'https://maps.app.goo.gl/go9iirELnwTWMncx8'
     },
+    // {
+    //     id: 'dandiya',
+    //     name: 'Dandiya Night',
+    //     tagline: 'Whispers of love in henna art',
+    //     date: '24 January 2027',
+    //     day: 'Sunday',
+    //     time: '7:00 PM onwards',
+    //     venue: 'Adinath Apartment, Adarsh Nagar, Dungarpur',
+    //     icon: '❀',
+    //     directionsUrl: 'https://maps.app.goo.gl/KsiP3PtYZzJvSSx19'
+    // },
     {
-      id: 'dandiya',
-      name: 'Dandiya Night',
-      tagline: 'Whispers of love in henna art',
-      date: '24 January 2027',
-      day: 'Sunday',
-      time: '7:00 PM onwards',
-      venue: 'Adinath Apartment, Adarsh Nagar, Dungarpur',
-      icon: '❀',
-      directionsUrl: 'https://maps.app.goo.gl/KsiP3PtYZzJvSSx19'
-    },
-    {
-      id: 'binoli',
-      name: 'Binoli',
+      id: 'sangeet',
+      name: 'Sangeet',
       tagline: 'An evening of music, dance & joy',
       date: '25 January 2027',
       day: 'Monday',
       time: '7:00 PM onwards',
-      venue: 'Adinath Apartment, Adarsh Nagar, Dungarpur',
+      venue: 'Gurukul, Rishabhdev, Udaipur',
       icon: '♪',
-      directionsUrl: 'https://maps.app.goo.gl/KsiP3PtYZzJvSSx19'
+      directionsUrl: 'https://maps.app.goo.gl/go9iirELnwTWMncx8'
     },
     {
       id: 'wedding',
@@ -113,27 +103,27 @@ export const weddingData = {
       icon: '✺',
       directionsUrl: 'https://maps.app.goo.gl/go9iirELnwTWMncx8'
     },
-    {
-      id: 'reception',
-      name: 'Reception',
-      tagline: 'A celebration of forever',
-      date: '27 January 2027',
-      day: 'Wednesday',
-      time: '5:30 PM onwards',
-      venue: 'Vagad Gandhi Vatika, Dungarpur',
-      icon: '✦',
-      directionsUrl: 'https://maps.app.goo.gl/fSVsDpeQXqLrq5Nv6'
-    }
+    // {
+    //     id: 'reception',
+    //     name: 'Reception',
+    //     tagline: 'A celebration of forever',
+    //     date: '27 January 2027',
+    //     day: 'Wednesday',
+    //     time: '5:30 PM onwards',
+    //     venue: 'Vagad Gandhi Vatika, Dungarpur',
+    //     icon: '✦',
+    //     directionsUrl: 'https://maps.app.goo.gl/fSVsDpeQXqLrq5Nv6'
+    // }
   ],
   gallery: [
-    '/assets/images/11.jpeg',
     '/assets/images/8.jpeg',
+    '/assets/images/11.jpeg',
     '/assets/images/9.jpeg',
     '/assets/images/12.jpeg',
   ],
   footer: {
     thankYou: 'Thank you for being part of our journey',
-    signature: 'Ishank ❤ Noopur',
+    signature: 'Noopur ❤ Ishank',
     date: '26 January 2027'
   }
 };
